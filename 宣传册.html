@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>高空抛物法律宣传册</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: #1a1a1a;
+            overflow-x: hidden;
+        }
+
+        /* 仿H5滑动容器 */
+        .swipe-container {
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            height: 100vh;
+            width: 100%;
+            scroll-behavior: smooth;
+        }
+
+        .page {
+            scroll-snap-align: start;
+            min-height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1.5rem;
+            position: relative;
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* 各页独立背景色/渐变 */
+        .page-1 { background: linear-gradient(145deg, #fcd9b8 0%, #f5a65a 100%); }
+        .page-2 { background: linear-gradient(135deg, #f0f4ff 0%, #d9e2fb 100%); }
+        .page-3 { background: linear-gradient(135deg, #fff5ed 0%, #ffe0cc 100%); }
+        .page-4 { background: linear-gradient(135deg, #e8f0fe 0%, #cfe3ff 100%); }
+        .page-5 { background: linear-gradient(145deg, #1e2b3c 0%, #0f1a24 100%); }
+
+        /* 卡片样式 */
+        .card {
+            background: rgba(255,255,255,0.94);
+            backdrop-filter: blur(2px);
+            border-radius: 48px;
+            padding: 2rem 1.6rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 380px;
+            transition: all 0.2s ease;
+        }
+
+        .title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .sub {
+            font-size: 1rem;
+            color: #444;
+            border-left: 4px solid #ff7b2c;
+            padding-left: 12px;
+            margin: 1rem 0;
+        }
+
+        .law-box {
+            background: #fef7e0;
+            padding: 1.2rem;
+            border-radius: 28px;
+            margin: 1.2rem 0;
+            border-left: 6px solid #c0392b;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #c0392b;
+        }
+
+        .step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin: 1.3rem 0;
+            background: white;
+            padding: 12px 18px;
+            border-radius: 60px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .step-icon {
+            background: #ff7b2c;
+            color: white;
+            width: 44px;
+            height: 44px;
+            border-radius: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .slogan {
+            font-size: 2rem;
+            font-weight: 900;
+            text-align: center;
+            color: #FFE6B0;
+            text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            letter-spacing: 2px;
+        }
+
+        .quote {
+            font-size: 0.9rem;
+            color: #ffe6c7;
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .btn-next {
+            margin-top: 2rem;
+            background: #000000aa;
+            backdrop-filter: blur(8px);
+            padding: 12px 20px;
+            border-radius: 60px;
+            color: white;
+            font-size: 0.9rem;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .danger-text {
+            color: #b91c1c;
+            font-weight: 800;
+        }
+
+        hr {
+            margin: 1rem 0;
+        }
+
+        footer {
+            font-size: 10px;
+            text-align: center;
+            margin-top: 2rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+<div class="swipe-container">
+    <!-- 第1页：封面（问题场景） -->
+    <div class="page page-1">
+        <div class="card" style="text-align: center;">
+            <div style="font-size: 4rem;">⚠️</div>
+            <div class="title">随手一扔<br>能判几年？</div>
+            <div class="sub">高空抛物 —— 从缺德到犯罪，仅需3秒</div>
+            <div style="background: #ffeedd; border-radius: 32px; padding: 12px; margin-top: 16px;">
+                <span style="font-weight:bold;">🪨 一枚鸡蛋从25楼抛下</span><br>
+                冲击力足以当场致人死亡
+            </div>
+            <div style="margin-top: 32px; font-size: 0.85rem; color: #553b1f;">
+                👇 下滑继续 👇
+            </div>
+        </div>
+    </div>
+
+    <!-- 第2页：法律依据（核心法条图文解读） -->
+    <div class="page page-2">
+        <div class="card">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <span style="font-size: 2rem;">⚖️</span>
+                <span style="font-weight: 800; font-size: 1.6rem;">法律亮剑</span>
+            </div>
+            <div style="background: #2c3e66; color:white; padding: 10px 16px; border-radius: 30px; display: inline-block; margin: 12px 0 8px 0; font-size: 0.8rem;">2021.3.1 高空抛物罪正式入刑</div>
+            <div class="law-box">
+                <strong style="font-size:1.2rem;">📖 《刑法》第291条之二</strong><br>
+                “从建筑物或者其他高空抛掷物品，情节严重的，处<strong class="danger-text">一年以下有期徒刑、拘役或者管制</strong>，并处或者单处罚金。”
+            </div>
+            <div style="background:#fff0e0; border-radius: 20px; padding: 14px;">
+                <span style="font-weight:bold;">🚨 升级风险</span><br>
+                若故意砸中他人 → <strong class="danger-text">故意伤害罪/故意杀人罪</strong> → 最高可判<strong class="danger-text">死刑</strong>
+            </div>
+            <footer>※ 造成财物损失同样承担民事赔偿</footer>
+        </div>
+    </div>
+
+    <!-- 第3页：以案说法（真实案例图解） -->
+    <div class="page page-3">
+        <div class="card">
+            <div style="font-size: 1.8rem; font-weight: 800;">⚠️ 以案说法</div>
+            <div style="margin: 18px 0 8px 0; border-bottom: 2px solid #ffb347; display: inline-block; font-weight: bold;">真实案例 💔</div>
+            
+            <div style="margin: 15px 0;">
+                <div style="background:#f3eee8; border-radius: 24px; padding: 12px;">
+                    <span style="background:#c0392b; color:white; padding: 2px 10px; border-radius: 20px;">2023·深圳</span>
+                    <p style="margin-top: 8px;"><strong>28楼抛下旧风扇</strong>，砸中路过老人头部，致重伤昏迷。</p >
+                    <p style="color:#b91c1c;"><strong>判决：有期徒刑8个月 + 赔偿42万元</strong></p >
+                </div>
+            </div>
+
+            <div style="background:#222; color:#ffd966; border-radius: 24px; padding: 12px; text-align: center;">
+                📊 <strong>高空坠物杀伤力</strong><br>
+                🥚 4楼鸡蛋 → 起包 &nbsp;&nbsp; 🥚 8楼鸡蛋 → 头骨骨折<br>
+                🥚 18楼鸡蛋 → <span style="color:#ff7b2c;">致命</span>&nbsp;&nbsp; 🥚 25楼鸡蛋 → 击穿3mm钢板
+            </div>
+
+            <div style="margin-top: 18px; font-size: 0.85rem; background: #ffffffaa; border-radius: 28px; padding: 8px; text-align: center;">
+                💣 你随手抛下的，可能是别人的人生
+            </div>
+        </div>
+    </div>
+
+    <!-- 第4页：行动指南（居民维权步骤图） -->
+    <div class="page page-4">
+        <div class="card">
+            <div style="font-size: 1.8rem; font-weight: 800;">🛡️ 被砸了怎么办？</div>
+            <div style="margin: 5px 0 15px 0;">记住4步，有效维权</div>
+            
+            <div class="step">
+                <div class="step-icon">1</div>
+                <div><strong>🚨 立刻报警 (110)</strong><br>保护现场，不要移动伤者</div>
+            </div>
+            <div class="step">
+                <div class="step-icon">2</div>
+                <div><strong>📸 拍照/录像取证</strong><br>抛掷位置、物品、受伤部位</div>
+            </div>
+            <div class="step">
+                <div class="step-icon">3</div>
+                <div><strong>👀 寻找目击证人 & 物业</strong><br>调取监控，固定证据链</div>
+            </div>
+            <div class="step">
+                <div class="step-icon">4</div>
+                <div><strong>⚖️ 起诉或刑事报案</strong><br>无法查明侵权人 → 可起诉整栋楼可能加害的住户（民法典1254条）</div>
+            </div>
+            <div style="background:#ffdaaf; border-radius: 28px; padding: 12px; text-align: center; margin-top: 12px;">
+                💡 物业不作为？同时投诉住建部门/街道办
+            </div>
+        </div>
+    </div>
+
+    <!-- 第5页：宣传口号 -->
+    <div class="page page-5">
+        <div class="card" style="background: #2c3e2fdd; backdrop-filter: blur(8px); text-align: center;">
+            <div class="slogan">“悬在城市上空的痛，<br>止于你我手中的德。”</div>
+            <div style="height: 2px; background: #ffbc6e; width: 80px; margin: 20px auto;"></div>
+            <div style="color:#fdebb3; font-size: 1rem;">拒绝高空抛物<br>守护头顶安全</div>
+            <div class="quote">—— 随手一分，道德十分 ——</div>
+            <div style="margin-top: 32px; display: flex; gap: 12px; justify-content: center;">
+                <span style="background:#ffffff30; padding: 6px 16px; border-radius: 40px;">查不明 全楼连坐</span>
+                <span style="background:#ffffff30; padding: 6px 16px; border-radius: 40px;">查得清 刑责难逃</span>
+            </div>
+        </div>
+        <div style="margin-top: 24px; font-size: 11px; color: #ccc; text-align: center;">转发扩散 让更多人懂法</div>
+    </div>
+</div>
+<script>
+    // 增加简单提示：让下滑体验更友好
+    console.log("高空抛物普法H5 — 上下滑动阅读5页")
+</script>
+</body>
+</html>
